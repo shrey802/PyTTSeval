@@ -1,7 +1,7 @@
 python==3.10.18
-pip==25.1
+pip==25.3
 setuptools==78.1.1
-wheel==0.45.1
+wheel==0.46.2
 tzdata==2025b
 librosa
 metrics-0.0.2
